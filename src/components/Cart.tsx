@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { X, Minus, Plus, ShoppingBag, Repeat } from 'lucide-react';
+import React from 'react';
+import { X, Minus, Plus, ShoppingBag } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 interface CartProps {
@@ -9,7 +9,7 @@ interface CartProps {
 }
 
 const Cart: React.FC<CartProps> = ({ isOpen, onClose, onCheckout }) => {
-  const { cart, updateQuantity, removeFromCart } = useApp();
+  const { cart, updateQuantity } = useApp();
 
   const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
   const deliveryFee = subtotal > 0 ? 9.90 : 0;

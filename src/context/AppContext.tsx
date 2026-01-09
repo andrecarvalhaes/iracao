@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, ReactNode, useEffect } from 'react';
+import React, { createContext, useContext, useState, ReactNode } from 'react';
 import { CartItem, Order, Product, ViewMode } from '../types';
 
 interface AppContextType {

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, CreditCard, Smartphone, Wallet, Repeat, Calendar } from 'lucide-react';
+import { X, CreditCard, Smartphone, Repeat } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 interface CheckoutProps {
